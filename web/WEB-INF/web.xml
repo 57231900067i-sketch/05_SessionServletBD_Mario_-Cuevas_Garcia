@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="5.0" xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd">
+
+    <!-- Servlet Alumnos CRUD -->
+    <servlet>
+        <servlet-name>Servlet_Alumno</servlet-name>
+        <servlet-class>control.Servlet_Alumno</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>Servlet_Alumno</servlet-name>
+        <url-pattern>/SAlumno</url-pattern>
+    </servlet-mapping>
+
+    <!-- Servlet Login -->
+    <servlet>
+        <servlet-name>SLogin</servlet-name>
+        <servlet-class>control.SLogin</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SLogin</servlet-name>
+        <url-pattern>/SLogin</url-pattern>
+    </servlet-mapping>
+
+    <!-- Servlet Registro -->
+    <servlet>
+        <servlet-name>SRegistro</servlet-name>
+        <servlet-class>control.SRegistro</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SRegistro</servlet-name>
+        <url-pattern>/SRegistro</url-pattern>
+    </servlet-mapping>
+
+    <!-- Servlet Verificar -->
+    <servlet>
+        <servlet-name>SVerificar</servlet-name>
+        <servlet-class>control.SVerificar</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SVerificar</servlet-name>
+        <url-pattern>/SVerificar</url-pattern>
+    </servlet-mapping>
+
+    <!-- Servlet Admin -->
+    <servlet>
+        <servlet-name>SAdmin</servlet-name>
+        <servlet-class>control.SAdmin</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SAdmin</servlet-name>
+        <url-pattern>/SAdmin</url-pattern>
+    </servlet-mapping>
+
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>

@@ -1,0 +1,14 @@
+control\SRegistro.class
+com\mycompany\formularoos_en_paginas\resources\JakartaEE10Resource.class
+dao\DAOAlumno.class
+util\EnviarCorreo$1.class
+control\SAdmin.class
+modelo\Alumno.class
+control\Servlet_Alumno.class
+control\SVerificar.class
+conexion\ConexionMySQL.class
+util\EnviarCorreo.class
+control\SLogin.class
+com\mycompany\formularoos_en_paginas\JakartaRestConfiguration.class
+modelo\Usuario.class
+dao\DAOUsuario.class
